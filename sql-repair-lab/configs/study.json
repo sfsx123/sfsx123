@@ -1,0 +1,24 @@
+{
+  "train": 1200,
+  "dev": 0,
+  "spider": null,
+  "resample": true,
+  "seeds": [
+    17,
+    43
+  ],
+  "repairs": 3,
+  "sampling_seed": 2026,
+  "model": "Qwen3.8-27B",
+  "model_revision": "default",
+  "temperature": 0.6,
+  "max_tokens": 1024,
+  "extra_body": {
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "cost_per_1k": 0.001,
+  "sql_timeout": 15,
+  "max_rows": 50000
+}
